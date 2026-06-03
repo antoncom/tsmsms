@@ -1,3 +1,5 @@
+-- Словарь событий сервиса Tsmodem, который используется как управляющее звено для сервиса Tsmsms
+
 local ubus_response_status = {
     OK = "ok",
     ERROR = "error",

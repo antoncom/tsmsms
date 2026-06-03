@@ -1,3 +1,5 @@
+-- Основной файл, реализующий паттерн "state machine"
+
 local STATE = require "tsmsms.constants.state"
 local UBUS_RESPONSE_STATUS = require "tsmsms.constants.ubus_response_status"
 local CMS_ERROR = require "tsmsms.constants.cms_error"

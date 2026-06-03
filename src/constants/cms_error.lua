@@ -1,3 +1,5 @@
+-- Словарь ошибок и сообщений
+
 local CMS_ERROR = {
     [1] = {
         title = "Unassigned (unallocated) number",
