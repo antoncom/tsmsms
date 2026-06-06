@@ -17,7 +17,7 @@ local state_machine = {
     state = STATE.WAIT,
     module_name = "tsmsms",
     timeout_timer = uloop.timer(function () end),
-    tsmodem_driver_response_timeout = 60,
+    tsmodem_driver_response_timeout = 30,
     send_sms = { part = 0, chunks = {} },
     send_sms_error_counter = 0,
     read_all_sms_buffer = {},
