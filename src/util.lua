@@ -23,7 +23,7 @@ local util = require "luci.util"
 local dbg = {}
 
 function if_debug(title, value, comment)
-   local is_debug = (uci:get("tsmatconsole", "debug", "enable") == "1")
+   local is_debug = (uci:get("tsmsms", "general", "debug") == "1")
    local val = ""
 
    if (is_debug) then
