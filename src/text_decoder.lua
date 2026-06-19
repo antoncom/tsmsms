@@ -1,3 +1,5 @@
+-- Модуль преобразования текста в различные форматы
+
 local text_decoder = {}
 
 -- Convert a hex string (e.g., "0041") into a raw byte string (e.g., "\x00\x41")

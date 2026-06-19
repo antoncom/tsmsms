@@ -1,4 +1,4 @@
--- Служебные функции
+-- Модуль служебных функций
 
 local uci = require "luci.model.uci".cursor()
 local util = require "luci.util"

@@ -1,5 +1,6 @@
-local text_encoder = require "tsmsms.text_encoder"
+-- Модуль конвертирует SMS-сообщение в формат PDU
 
+local text_encoder = require "tsmsms.text_encoder"
 local pdu_encoder = {}
 
 -- Конвертирует номер получателя в PDU формат

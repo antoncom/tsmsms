@@ -1,3 +1,6 @@
+
+-- Модуль формирует тектовый "чанк" для АТ-команды отправки SMS.
+
 local pdu_encoder = require "tsmsms.pdu_encoder"
 require "tsmsms.util"
 
